@@ -1,0 +1,24 @@
+6am:dormir
+7am:dormir
+8am:dormir
+9am:construir
+10am:reunión
+11am:reunión
+12am:programar
+1pm:alimentación
+2pm:televisión
+3pm:internet
+4pm:programar
+5pm:reunión
+6pm:programar
+7pm:alimentación
+8pm:programar
+9pm:caminar
+10pm:ocio
+11pm:FAPTIME
+12pm:televisión
+1am:redes sociales
+2am:dormir
+3am:dormir
+4am:dormir
+5am:dormir
