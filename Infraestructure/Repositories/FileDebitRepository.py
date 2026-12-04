@@ -17,6 +17,9 @@ class FileDebitRepository(IDebitRepository):
     
     def save_pay_debit_report(self, path: str, content: str) -> bool:
         return self.file_writer.overWritefile(path, content)
+
+    def get_debit_by_path(self, path: str) -> Response:
+        return self.file_reader.getFileDataFromPath(path)
     
     def get_all_debit_path_report_by_year(self, path: str, YYYY: str) -> Response:
         _path = f"{path}{YYYY}"

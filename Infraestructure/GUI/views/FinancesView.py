@@ -343,8 +343,8 @@ class FinancesView(Screen):
         cmbxDebitYYYY = ttk.Combobox(self.canvas, state='readonly', width=6)
         self._tempDebitArrayItems.append(cmbxDebitYYYY)
         _path = self.manager.controller.pathController.getPathByCODE("ECONOMY_DEBIT")
-        _get_yyyy_data = self.manager.controller.dependencies["debit_use_case_get_all_years_of_debits"].execute(_path)
-        
+        _get_yyyy_data = self.manager.controller.dependencies["debit_use_case_get_all_years_of_debits_active"].execute(_path)
+
         if _get_yyyy_data["success"] and _get_yyyy_data["qty"] > 0:
             cmbxDebitYYYY['values'] = _get_yyyy_data["data"]
             cmbxDebitYYYY.current(0)
@@ -352,6 +352,8 @@ class FinancesView(Screen):
             btnViewDebitsByYYYY = tk.Button(self.canvas, text=self.lang.getText("text_button_load"), command=lambda: self._drawDebitPaymentsHistoryOfDebits(cmbxDebitYYYY))
             self._tempDebitArrayItems.append(btnViewDebitsByYYYY)
             btnViewDebitsByYYYY.place(x=self._w * 0.6, y=self._h * 0.395)
+        else:
+            PopupView(self.master, self.manager, self.lang.getText("error_debit_not_fount_info"), "ERROR").render(500, 300)
 
     def _drawDebitPaymentsHistoryOfDebits(self, cmbxDebitYYYY):
         _YYYY = cmbxDebitYYYY.get()

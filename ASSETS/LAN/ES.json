@@ -198,6 +198,7 @@
   "ok_debit_payment":"Se ha registrado la deuda como pagada.",
   "error_debit_save": "No fue posible guardar la deuda por que contiene errores.",
   "error_debit_save_app": "Hubo un error al tratar de guardar el reporte económco.",
+  "error_debit_not_fount_info": "No se encontró información de deudas.",
   "debit_states": [
     "pendiente",
     "pagada"

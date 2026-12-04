@@ -16,6 +16,10 @@ class IDebitRepository(ABC):
         pass
 
     @abstractmethod
+    def get_debit_by_path(self, path: str) -> Response:
+        pass
+
+    @abstractmethod
     def get_all_debit_path_report_by_year(self, path: str, YYYY: str) -> Response:
         pass
 

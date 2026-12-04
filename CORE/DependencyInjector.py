@@ -68,6 +68,7 @@ from Infraestructure.UseCases.GetAllYearsOfDrugsUsage import GetAllYearsOfDrugsU
 from Infraestructure.UseCases.GetAllDrugsInformationFilterByYear import GetAllDrugsInformationFilterByYear
 from Infraestructure.UseCases.GetAllFeelsInformationFilterByYear import GetAllFeelsInformationFilterByYear
 from Infraestructure.UseCases.GetAllYearsOfFeelsUsage import GetAllYearsOfFeelsUsage
+from Infraestructure.UseCases.GetAllYearsOfEconomyDebitsActives import GetAllYearsOfEconomyDebitsActive
 # Femputadora
 from CORE.FEMPUTADORA.Femputadora import Femputadora
 # Graphics
@@ -136,6 +137,7 @@ class DependencyInjector:
         debit_use_case_make_debit_payment = MakeDebtPayment(debit_service)
         debit_use_case_get_all_debits_registered = LoadAllDebitsYearsRegistered(folders_use_case_get_all, debit_use_case_load_all_debits_peer_year)
         debit_use_case_get_all_years_of_debits = GetAllYearsOfEconomyDebits(folder_service)
+        debit_use_case_get_all_years_of_debits_active = GetAllYearsOfEconomyDebitsActive(folder_service, debit_service)
         schedule_use_case_save_24h_report = SaveSchedule24HReport(schedule_service)
         schedule_use_case_save_day_24 = SaveScheduleDay24(schedule_service)
         schedule_use_case_get_prediction_by_day = GetSchedulePredictionByDay(folders_use_case_get_all, files_use_case_get_all, schedule_service)
@@ -172,6 +174,7 @@ class DependencyInjector:
             "debit_use_case_make_debit_payment": debit_use_case_make_debit_payment,
             "debit_use_case_get_all_debits_registered": debit_use_case_get_all_debits_registered,
             "debit_use_case_get_all_years_of_debits": debit_use_case_get_all_years_of_debits,
+            "debit_use_case_get_all_years_of_debits_active": debit_use_case_get_all_years_of_debits_active,
             "schedule_use_case_save_24h_report": schedule_use_case_save_24h_report,
             "schedule_use_case_save_day_24": schedule_use_case_save_day_24,
             "schedule_use_case_get_prediction_by_day": schedule_use_case_get_prediction_by_day,
