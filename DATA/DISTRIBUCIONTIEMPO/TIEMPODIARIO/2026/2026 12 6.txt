@@ -1,0 +1,24 @@
+6am:dormir
+7am:deporte
+8am:redes sociales
+9am:video juegos
+10am:video juegos
+11am:video juegos
+12am:redes sociales
+1pm:alimentación
+2pm:bicicleta
+3pm:bicicleta
+4pm:bicicleta
+5pm:bicicleta
+6pm:bicicleta
+7pm:vida social
+8pm:internet
+9pm:internet
+10pm:internet
+11pm:internet
+12pm:dormir
+1am:dormir
+2am:dormir
+3am:dormir
+4am:dormir
+5am:dormir
